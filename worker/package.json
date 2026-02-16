@@ -1,0 +1,13 @@
+{
+  "name": "instagram-bookmarks-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker API for Instagram Bookmarks",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
